@@ -1,0 +1,12 @@
+D:\BCIT\CST\Sem4\COMP4952\Labs\OhMyAspire\OhMyAspire.ServiceDefaults\bin\Debug\net9.0\OhMyAspire.ServiceDefaults.deps.json
+D:\BCIT\CST\Sem4\COMP4952\Labs\OhMyAspire\OhMyAspire.ServiceDefaults\bin\Debug\net9.0\OhMyAspire.ServiceDefaults.dll
+D:\BCIT\CST\Sem4\COMP4952\Labs\OhMyAspire\OhMyAspire.ServiceDefaults\bin\Debug\net9.0\OhMyAspire.ServiceDefaults.pdb
+D:\BCIT\CST\Sem4\COMP4952\Labs\OhMyAspire\OhMyAspire.ServiceDefaults\obj\Debug\net9.0\OhMyAspire.ServiceDefaults.csproj.AssemblyReference.cache
+D:\BCIT\CST\Sem4\COMP4952\Labs\OhMyAspire\OhMyAspire.ServiceDefaults\obj\Debug\net9.0\OhMyAspire.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+D:\BCIT\CST\Sem4\COMP4952\Labs\OhMyAspire\OhMyAspire.ServiceDefaults\obj\Debug\net9.0\OhMyAspire.ServiceDefaults.AssemblyInfoInputs.cache
+D:\BCIT\CST\Sem4\COMP4952\Labs\OhMyAspire\OhMyAspire.ServiceDefaults\obj\Debug\net9.0\OhMyAspire.ServiceDefaults.AssemblyInfo.cs
+D:\BCIT\CST\Sem4\COMP4952\Labs\OhMyAspire\OhMyAspire.ServiceDefaults\obj\Debug\net9.0\OhMyAspire.ServiceDefaults.csproj.CoreCompileInputs.cache
+D:\BCIT\CST\Sem4\COMP4952\Labs\OhMyAspire\OhMyAspire.ServiceDefaults\obj\Debug\net9.0\OhMyAspire.ServiceDefaults.dll
+D:\BCIT\CST\Sem4\COMP4952\Labs\OhMyAspire\OhMyAspire.ServiceDefaults\obj\Debug\net9.0\refint\OhMyAspire.ServiceDefaults.dll
+D:\BCIT\CST\Sem4\COMP4952\Labs\OhMyAspire\OhMyAspire.ServiceDefaults\obj\Debug\net9.0\OhMyAspire.ServiceDefaults.pdb
+D:\BCIT\CST\Sem4\COMP4952\Labs\OhMyAspire\OhMyAspire.ServiceDefaults\obj\Debug\net9.0\ref\OhMyAspire.ServiceDefaults.dll

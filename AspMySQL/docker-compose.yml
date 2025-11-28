@@ -1,0 +1,36 @@
+version: '3.8'
+
+# volumes:
+#   datafiles:
+
+services:
+  # db:
+  #   image: mariadb:10.7.3 
+  #   volumes:
+  #     - datafiles:/var/lib/mysql
+  #   #restart: always
+  #   environment:
+  #     MYSQL_ROOT_PASSWORD: secret
+  #     MYSQL_TCP_PORT: 3306
+  db:
+    image: mcr.microsoft.com/mssql/server:2025-latest
+    volumes:
+    environment:
+      MSSQL_SA_PASSWORD: 1234
+      MSSQL_TCP_PORT: 3306
+
+  webapp:
+    build:
+      context: .
+    depends_on:
+      - db
+    ports:
+      - "7777:80"
+    #restart: always
+    environment:
+      - DBHOST=db
+      - DBPORT=3306
+      - DBPASSWORD=1234
+      - DBNAME=HappyDB
+
+  
